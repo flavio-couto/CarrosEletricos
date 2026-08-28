@@ -2,6 +2,9 @@
 
 Um notebookLM criado para tirar dúvidas sobre veículos elétricos no Brasil e no mundo.
 
+# LINK:
+https://notebook.google.com/notebook/dae9e936-2024-4e1e-bf31-dd1effaf926e
+
 
 
 ## 1. Contexto e Objetivos
